@@ -1,0 +1,197 @@
+body {
+    color: #34002f;
+    font-family: Menlo, Monaco, Consolas, "Courier New", monospace;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    padding-top: 60px;
+    font-family: Menlo, Monaco, Consolas, "Courier New", monospace;
+    font-size: 14px;
+    color: #34002f;
+    margin-top: auto;
+}
+
+/* Subpage 3-column header */
+.nav-buttons {
+    padding: 28px 40px 20px 40px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: start;
+    gap: 20px;
+}
+
+.nav-left {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.nav-buttons button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+    display: block;
+    line-height: 0;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+.nav-buttons .nav-left img,
+.nav-buttons .nav-right img {
+    height: 20px;
+    width: auto;
+    max-width: none;
+    display: block;
+    transition: opacity 0.3s ease;
+}
+
+.nav-buttons button:hover img {
+    opacity: 0.4;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}
+
+.custom-button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.custom-button img {
+    height: auto;
+    display: block;
+    max-width: 155px;
+}
+
+/* Gallery grid (design.html & fine-arts.html) */
+.image-buttons-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding-top: 115px;
+    padding-bottom: 100px;
+}
+
+.image-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.image-buttons.left-align {
+    justify-content: flex-start;
+    width: calc(360px * 3 + 30px * 2);
+    margin: 0 auto;
+}
+
+.image-button {
+    width: 360px;
+    height: 360px;
+    background-size: cover;
+    background-position: center;
+    background-color: #f0f0f0;
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+}
+
+.image-button:hover {
+    opacity: 0.5;
+}
+
+/* Illustration detail pages (fine-arts-1..10.html) */
+.image-container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex: 1;
+    padding-left: 20px;
+    padding-top: 40px;
+    gap: 30px;
+}
+
+.image-container img {
+    max-width: 50%;
+    height: auto;
+}
+
+.text-label {
+    font-family: Menlo, Monaco, Consolas, "Courier New", monospace;
+    font-size: 40px;
+    font-weight: bold;
+    color: #34002f;
+}
+
+.text-label-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.text-medium {
+    font-family: Menlo, Monaco, Consolas, "Courier New", monospace;
+    font-size: 20px;
+    color: #34002f;
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    .nav-buttons {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        padding: 20px;
+    }
+
+    .nav-left {
+        justify-content: center;
+    }
+
+    .nav-right {
+        align-items: center;
+    }
+
+    .button-container {
+        order: -1;
+        padding: 0 0 10px 0;
+    }
+
+    .image-buttons {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .image-buttons.left-align {
+        justify-content: center;
+        width: auto;
+    }
+
+    .image-button {
+        width: 150px;
+        height: 150px;
+    }
+}
