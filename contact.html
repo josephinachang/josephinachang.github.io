@@ -6,78 +6,8 @@
     <title>Contact - Design Portfolio</title>
     <link rel="icon" type="image/png" href="images/assets/favicon.png">
     <link rel="stylesheet" href="styles.css">
-    <style>
-        .contact-form-container {
-            max-width: 700px;
-            margin: 60px auto;
-            padding: 0 20px;
-            font-family: Menlo, Monaco, Consolas, "Courier New", monospace;
-        }
-        .contact-form-container h2 {
-            text-align: left;
-            color: #34002f;
-            margin-bottom: 30px;
-        }
-        .contact-form-container > img {
-            display: block;
-            margin: 0 auto 30px auto;
-            height: 28px;
-            width: auto;
-        }
-        .contact-form input,
-        .contact-form textarea {
-            color: #34002f;
-            width: 100%;
-            padding: 12px;
-            margin-bottom: 20px;
-            border: 1px solid #ccc;
-            border-radius: 4px;
-            font-size: 16px;
-            font-family: Menlo, Monaco, Consolas, "Courier New", monospace;
-            box-sizing: border-box;
-        }
-        .contact-form.submitted input:invalid,
-        .contact-form.submitted textarea:invalid {
-            border-color: #ff6b6b;
-        }
-        .contact-form textarea {
-            height: 150px;
-            resize: vertical;
-        }
-        .contact-form button {
-            width: auto;
-            padding: 0;
-            background: none;
-            border: none;
-            cursor: pointer;
-            display: block;
-            margin: 0 auto;
-        }
-        .contact-form button img {
-            height: 22px;
-            width: auto;
-            display: block;
-            transition: opacity 0.3s ease;
-        }
-        .contact-form button:hover img {
-            opacity: 0.4;
-        }
-        .contact-form button .message-sent {
-            display: none;
-            font-size: 18px;
-            color: #34002f;
-            font-family: Menlo, Monaco, Consolas, "Courier New", monospace;
-            padding: 10px 20px;
-        }
-        .contact-form button.sent img {
-            display: none;
-        }
-        .contact-form button.sent .message-sent {
-            display: block;
-        }
-    </style>
 </head>
-<body>
+<body class="contact-page">
     <div class="nav-buttons">
         <div class="nav-left">
             <button class="home-button" onclick="window.location.href='index.html'"><img src="images/assets/Home-button_BLUE_1.jpg" alt="Home"></button>

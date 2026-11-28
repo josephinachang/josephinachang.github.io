@@ -1,0 +1,463 @@
+/* Shared project page layout */
+.project-page .content {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 20px 40px;
+    gap: 30px;
+}
+
+.project-page .content > img {
+    height: auto;
+}
+
+.project-page .text-content {
+    flex: 1;
+    font-family: var(--font-mono);
+    font-size: 20px;
+    line-height: 1.6;
+    color: var(--color-text);
+    text-align: left;
+    margin-top: 50px;
+}
+
+.project-page .text-content p {
+    margin: 0;
+    padding: 0;
+}
+
+.project-page .text-content p + p {
+    margin-top: 20px;
+}
+
+.project-page .additional-images {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-top: 30px;
+    padding: 0 40px;
+}
+
+.project-page .additional-images img {
+    height: auto;
+}
+
+.project-page .image-row {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.project-page .section-title {
+    font-family: var(--font-mono);
+    font-size: 32px;
+    font-weight: bold;
+    color: var(--color-text);
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* 3974 */
+.project-3974 .content {
+    padding-left: 45px;
+}
+
+.project-3974 .content > img {
+    max-width: 30%;
+}
+
+.project-3974 .additional-images {
+    gap: 200px;
+    padding-left: 45px;
+}
+
+.project-3974 .additional-images img {
+    max-width: 70%;
+}
+
+.project-3974 .image-row {
+    width: 90vw;
+    margin-left: -40px;
+    padding: 0 40px;
+}
+
+.project-3974 .image-row img {
+    flex: 1;
+    width: 50%;
+}
+
+.project-3974 .image-row:last-child {
+    margin-bottom: 200px;
+}
+
+.project-3974 .additional-images img.large {
+    max-width: 90%;
+}
+
+.project-3974 .additional-images img.gap-after {
+    margin-bottom: 100px;
+}
+
+.project-3974 .additional-images img.larger {
+    width: 1200px;
+    max-width: 1200px;
+}
+
+.project-3974 .additional-images img.medium {
+    width: 1150px;
+    max-width: 1150px;
+}
+
+.project-3974 .additional-images img.largest {
+    width: 1250px;
+    max-width: 1250px;
+}
+
+.project-3974 .section-title {
+    margin-bottom: -100px;
+}
+
+/* AYEL */
+.project-ayel .content {
+    padding-left: 45px;
+}
+
+.project-ayel .content > img {
+    max-width: 20%;
+}
+
+.project-ayel .additional-images {
+    padding-left: 45px;
+}
+
+.project-ayel .additional-images img {
+    max-width: 75%;
+}
+
+.project-ayel .additional-images img.wide {
+    max-width: 80%;
+    width: 80%;
+}
+
+.project-ayel .additional-images img.large {
+    max-width: 120vw;
+    width: 120vw;
+    margin-left: calc(-10vw - 45px);
+    margin-right: calc(-10vw - 45px);
+    margin-bottom: 60px;
+}
+
+.project-ayel .additional-images img.gap-after {
+    margin-bottom: 300px;
+}
+
+.project-ayel .section-title {
+    margin-top: -50px;
+    margin-bottom: 120px;
+}
+
+.project-ayel .image-row {
+    width: 95vw;
+    margin-left: -40px;
+    padding: 0 40px;
+}
+
+.project-ayel .image-row img {
+    flex: 1;
+    width: 50%;
+}
+
+/* SEEDS! */
+.project-seeds .content {
+    display: block;
+    padding: 40px;
+    max-width: 1600px;
+    margin: 0;
+    margin-left: 40px;
+    font-family: var(--font-mono);
+    font-size: 20px;
+    line-height: 1.6;
+    color: var(--color-text);
+    text-align: left;
+}
+
+.project-seeds .content-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.project-seeds .content-row img {
+    max-width: 20%;
+    height: auto;
+}
+
+.project-seeds .text-content {
+    margin-top: 40px;
+}
+
+.project-seeds .additional-images {
+    align-items: stretch;
+    padding: 0;
+}
+
+.project-seeds .additional-images img {
+    max-width: 100%;
+}
+
+.project-seeds .image-row {
+    width: 90vw;
+    margin-left: -40px;
+    padding: 0 40px;
+}
+
+.project-seeds .image-row img {
+    flex: 1;
+    width: 50%;
+}
+
+/* Harley-Davidson Rebrand */
+.project-harley .content {
+    padding-left: 60px;
+    padding-top: 60px;
+}
+
+.project-harley .content > img {
+    max-width: 15%;
+}
+
+.project-harley .text-content {
+    margin-top: 30px;
+}
+
+.project-harley .additional-images {
+    padding-left: 60px;
+}
+
+.project-harley .additional-images img {
+    max-width: 75%;
+}
+
+.project-harley .additional-images img.gap-after {
+    margin-top: 60px;
+}
+
+.project-harley .section-title {
+    margin: 150px 0 100px 0;
+}
+
+.project-harley .image-row {
+    gap: 60px;
+    width: 90vw;
+    margin-left: -40px;
+    padding: 0 40px;
+    justify-content: center;
+}
+
+.project-harley .image-row img {
+    flex: 1;
+    width: 50%;
+    max-width: 45%;
+}
+
+/* Hungry Hippo */
+.project-hungry-hippo .content {
+    padding-left: 60px;
+    padding-top: 60px;
+}
+
+.project-hungry-hippo .content > img {
+    max-width: 15%;
+}
+
+.project-hungry-hippo .video-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 40px;
+    padding-top: 100px;
+}
+
+.project-hungry-hippo .video-container video {
+    max-width: 60%;
+    height: auto;
+}
+
+/* Meta Ranger */
+.project-meta-ranger .content {
+    padding-left: 45px;
+    padding-top: 20px;
+}
+
+.project-meta-ranger .content > img {
+    max-width: 15%;
+    margin-top: 40px;
+}
+
+.project-meta-ranger .additional-images {
+    padding-left: 45px;
+}
+
+.project-meta-ranger .additional-images img {
+    max-width: 60%;
+}
+
+/* PARCH */
+.project-parch .content {
+    padding-left: 60px;
+}
+
+.project-parch .content > img {
+    max-width: 25%;
+}
+
+.project-parch .text-content {
+    margin-top: 30px;
+}
+
+.project-parch .additional-images {
+    gap: 30px;
+    margin-top: 0;
+    padding: 40px;
+    padding-top: 60px;
+}
+
+.project-parch .image-row {
+    position: relative;
+    gap: 30px;
+    justify-content: center;
+    width: 100%;
+}
+
+.project-parch .image-row img {
+    max-width: 45%;
+}
+
+.project-parch .image-row:nth-child(2) {
+    margin-top: 120px;
+}
+
+.project-parch .image-row:nth-child(2) img,
+.project-parch .image-row:nth-child(3) img {
+    max-width: 30%;
+}
+
+.project-parch .image-column {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 45%;
+}
+
+.project-parch .image-column.right-column {
+    gap: 0;
+}
+
+.project-parch .image-column img {
+    max-width: 100%;
+}
+
+.project-parch .image-column img:nth-child(2) {
+    margin-top: 60px;
+}
+
+.project-parch .image-column.right-column img:nth-child(2) {
+    margin-top: 291px;
+}
+
+.project-parch .image-column.right-column img:nth-child(3),
+.project-parch .image-column.right-column img:nth-child(4) {
+    margin-top: 0;
+}
+
+.project-parch .image-column.right-column img:nth-child(2),
+.project-parch .image-column.right-column img:nth-child(3),
+.project-parch .image-column.right-column img:nth-child(4) {
+    max-width: 90%;
+}
+
+.project-parch .section-title {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    transform: translateY(-50%);
+}
+
+/* Hiking Shoes */
+.project-shoe-design .content {
+    padding-left: 60px;
+}
+
+.project-shoe-design .title-text {
+    font-family: var(--font-mono);
+    font-size: 40px;
+    font-weight: bold;
+    color: var(--color-text);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 50px;
+}
+
+.project-shoe-design .text-content {
+    margin-top: 30px;
+}
+
+.project-shoe-design .additional-images {
+    gap: 80px;
+    margin-top: 0;
+    padding: 40px;
+    padding-top: 60px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.project-shoe-design .image-row {
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 0;
+}
+
+.project-shoe-design .image-row img {
+    max-width: 22%;
+}
+
+.project-shoe-design .image-row.two-images {
+    align-items: flex-start;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.project-shoe-design .image-row.two-images img {
+    width: auto;
+    max-width: calc(50% - 10px);
+    flex: 0 0 auto;
+    margin: 0;
+}
+
+.project-shoe-design .image-row.two-images img:nth-child(2) {
+    max-width: calc(48% - 10px);
+    margin-top: 9px;
+    margin-left: -10px;
+}
+
+.project-shoe-design .additional-images > img {
+    max-width: 75%;
+    margin-bottom: 0;
+}
+
+.project-shoe-design .additional-images > img.gap-above {
+    margin-top: 0;
+}
+
+.project-shoe-design .section-title {
+    margin-top: 150px;
+    margin-bottom: -20px;
+}

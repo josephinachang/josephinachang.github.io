@@ -1,6 +1,12 @@
+:root {
+    --color-text: #34002f;
+    --font-mono: Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+
+/* Base layout & typography */
 body {
-    color: #34002f;
-    font-family: Menlo, Monaco, Consolas, "Courier New", monospace;
+    color: var(--color-text);
+    font-family: var(--font-mono);
     margin: 0;
     display: flex;
     flex-direction: column;
@@ -11,9 +17,9 @@ footer {
     text-align: center;
     padding: 20px;
     padding-top: 60px;
-    font-family: Menlo, Monaco, Consolas, "Courier New", monospace;
+    font-family: var(--font-mono);
     font-size: 14px;
-    color: #34002f;
+    color: var(--color-text);
     margin-top: auto;
 }
 
@@ -85,7 +91,47 @@ footer {
     max-width: 155px;
 }
 
-/* Gallery grid (design.html & fine-arts.html) */
+/* Home page (index.html) */
+.home-page .button-container {
+    width: 100%;
+    padding: 20px 0;
+    padding-top: 85px;
+}
+
+.home-page .custom-button img {
+    max-width: 185px;
+}
+
+.home-page .main-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: -60px;
+}
+
+.home-page .main-content button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    padding: 0;
+    font-size: 24px;
+}
+
+.home-page .main-content button img {
+    height: 24px;
+    width: auto;
+    display: block;
+    transition: opacity 0.3s ease;
+}
+
+.home-page .main-content button:hover img {
+    opacity: 0.4;
+}
+
+/* Gallery grid (design.html & illustrations.html) */
 .image-buttons-container {
     display: flex;
     flex-direction: column;
@@ -124,7 +170,29 @@ footer {
     opacity: 0.5;
 }
 
-/* Illustration detail pages (fine-arts-1..10.html) */
+/* Gallery thumbnail images */
+.thumb-jaguar { background-image: url('images/work/jaguar/Final%20Jaguar%20Rebrand%20Logo.jpg'); }
+.thumb-harley { background-image: url('images/work/harley-davidson/design-5.jpg'); }
+.thumb-3974 { background-image: url('images/work/3974/design-2.jpg'); }
+.thumb-seeds { background-image: url('images/work/seeds/design-1.jpg'); }
+.thumb-meta-ranger { background-image: url('images/work/meta-ranger/design-4.jpg'); }
+.thumb-ayel { background-image: url('images/work/ayel/design-3.jpg'); }
+.thumb-shoe-design { background-image: url('images/work/shoe-design/design-6.jpg'); }
+.thumb-parch { background-image: url('images/work/parch/parch-1.jpg'); }
+.thumb-hungry-hippo { background-image: url('images/work/hungry-hippo/hungry-hippo.png'); }
+
+.thumb-illustration-1 { background-image: url('images/work/illustrations/illustrations-1.jpg'); }
+.thumb-illustration-2 { background-image: url('images/work/illustrations/illustrations-2.jpg'); }
+.thumb-illustration-3 { background-image: url('images/work/illustrations/illustrations-3.jpg'); }
+.thumb-illustration-4 { background-image: url('images/work/illustrations/illustrations-4.jpg'); }
+.thumb-illustration-5 { background-image: url('images/work/illustrations/illustrations-5.jpg'); }
+.thumb-illustration-6 { background-image: url('images/work/illustrations/illustrations-6.jpg'); }
+.thumb-illustration-7 { background-image: url('images/work/illustrations/illustrations-7.jpg'); }
+.thumb-illustration-8 { background-image: url('images/work/illustrations/illustrations-8.jpg'); }
+.thumb-illustration-9 { background-image: url('images/work/illustrations/illustrations-9.jpg'); }
+.thumb-illustration-10 { background-image: url('images/work/illustrations/illustrations-10.jpg'); }
+
+/* Illustration detail pages (illustrations/illustrations-1..10.html) */
 .image-container {
     display: flex;
     justify-content: flex-start;
@@ -140,11 +208,23 @@ footer {
     height: auto;
 }
 
+.image-container.image-container-medium img {
+    max-width: 40%;
+}
+
+.image-container.image-container-compact img {
+    max-width: 35%;
+}
+
 .text-label {
-    font-family: Menlo, Monaco, Consolas, "Courier New", monospace;
+    font-family: var(--font-mono);
     font-size: 40px;
     font-weight: bold;
-    color: #34002f;
+    color: var(--color-text);
+}
+
+.text-label.text-label-compact {
+    font-size: 34px;
 }
 
 .text-label-container {
@@ -154,10 +234,144 @@ footer {
 }
 
 .text-medium {
-    font-family: Menlo, Monaco, Consolas, "Courier New", monospace;
+    font-family: var(--font-mono);
     font-size: 20px;
-    color: #34002f;
+    color: var(--color-text);
     margin-top: 10px;
+}
+
+/* About page (about-me.html) */
+.about-page .content-row {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px 40px 0 40px;
+    gap: 90px;
+}
+
+.about-page .image-left {
+    width: 405px;
+    max-width: 28%;
+    height: auto;
+    margin: 0;
+    margin-top: 55px;
+    padding: 0;
+    flex-shrink: 0;
+}
+
+.about-page .text-content {
+    max-width: 750px;
+    padding: 0;
+    margin: 0;
+    margin-top: 50px;
+    font-family: var(--font-mono);
+    font-size: 20px;
+    line-height: 1.6;
+    color: var(--color-text);
+    text-align: justify;
+}
+
+.about-page .text-content p {
+    margin: 0;
+    padding: 0;
+}
+
+.about-page .text-content p + p {
+    margin-top: 40px;
+}
+
+/* Contact page (contact.html) */
+.contact-form-container {
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 0 20px;
+    font-family: var(--font-mono);
+}
+
+.contact-form-container > img {
+    display: block;
+    margin: 0 auto 30px auto;
+    height: 28px;
+    width: auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+    color: var(--color-text);
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    font-family: var(--font-mono);
+    box-sizing: border-box;
+}
+
+.contact-form.submitted input:invalid,
+.contact-form.submitted textarea:invalid {
+    border-color: #ff6b6b;
+}
+
+.contact-form textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+.contact-form button {
+    width: auto;
+    padding: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+}
+
+.contact-form button img {
+    height: 22px;
+    width: auto;
+    display: block;
+    transition: opacity 0.3s ease;
+}
+
+.contact-form button:hover img {
+    opacity: 0.4;
+}
+
+.contact-form button .message-sent {
+    display: none;
+    font-size: 18px;
+    color: var(--color-text);
+    font-family: var(--font-mono);
+    padding: 10px 20px;
+}
+
+.contact-form button.sent img {
+    display: none;
+}
+
+.contact-form button.sent .message-sent {
+    display: block;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .about-page .content-row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-page .image-left {
+        max-width: 80%;
+        height: auto;
+        margin-left: 0;
+        margin-top: 0;
+    }
+
+    .about-page .text-content {
+        margin: 20px auto 0 auto;
+    }
 }
 
 @media (max-width: 768px) {
